@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Conversion</string>
+    <string name="titre_app">Conversion de monnaie</string>
+    <string name="euro_to_dt">Euro → DT</string>
+    <string name="dt_to_euro">DT → Euro</string>
+    <string name="convertir">Convertir</string>
+    <string name="resultat">Résultat :</string>
+</resources>

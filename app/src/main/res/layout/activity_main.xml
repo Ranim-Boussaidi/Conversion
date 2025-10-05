@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/titre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titre_app"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/monnaie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrer le montant"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="15dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGp"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioButton01"
+            android:text="@string/euro_to_dt" />
+
+        <RadioButton
+            android:id="@+id/radioButton02"
+            android:text="@string/dt_to_euro" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonConversion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/convertir"
+        android:layout_marginTop="15dp" />
+
+    <TextView
+        android:id="@+id/resultat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/resultat"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
